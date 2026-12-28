@@ -63,8 +63,20 @@ Les lignes 15-19 ans sont données pour information. À cet âge, les mères son
 - Avant un an, l'estimation indirecte est plus basse que l'UNICEF sur onze points sur douze. Le partage entre 0-1 an et 1-4 ans dépend de la table-type choisie, et le modèle Nord place relativement plus de décès après un an.
 - Le point des garçons en 2020 s'écarte de 16 points. Il repose sur les mères de 20-24 ans et n'apparaît ni chez les filles, ni dans les données de l'UNICEF. Rien ne permet d'y voir une vraie hausse de la mortalité.
 
+![Mortalité avant un an](resultats/infantile.png)
+
+Décès avant un an pour 1 000 naissances. L'estimation indirecte est presque toujours un peu plus basse que celle de l'UNICEF.
+
 Le rapport décrivait aussi une hausse chez les filles en 2020. Les chiffres montrent au contraire une baisse.
 
 ## 5. Non reproduit
 
-Les résultats par niveau de vie et par instruction de la mère n'existaient que sous forme de graphiques. Ils demandent les microdonnées (`microdonnees.R`).
+Les résultats par niveau de vie et par instruction de la mère n'existaient que sous forme de graphiques. Ils demandent les microdonnées (`microdonnees.R`). Voici les figures du rapport.
+
+![Mortalité selon l'instruction](resultats/rapport_instruction.png)
+
+Figures du rapport : mortalité avant un an selon l'instruction et l'âge de la mère, filles à gauche, garçons à droite. En bleu sans instruction, en orange primaire, en gris secondaire, en jaune supérieur. Les pics du niveau supérieur viennent sans doute d'effectifs très faibles.
+
+![Mortalité selon le niveau de vie](resultats/rapport_niveau_de_vie.png)
+
+Mortalité avant un an selon le niveau de vie, hommes à gauche, femmes à droite. Les courbes se croisent sans ordre clair. La courbe « moyen », presque nulle à tous les âges, est peu crédible et reste à vérifier sur les microdonnées.

@@ -19,6 +19,7 @@ EDS 2022, méthode de Brass dans sa version Trussell, table-type Princeton Nord.
 ```
 Rscript installer.R
 Rscript analyse.R
+Rscript graphiques.R
 ```
 
 `resultats/controles.csv` compare chaque valeur recalculée à celle du rapport.
