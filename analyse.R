@@ -27,4 +27,9 @@ write.csv(transform(d[c("sexe", "age", "date_corrigee", "q1", "q5_corrige")], da
 g <- rbind(data.frame(sexe = d$sexe, t = d$date_corrigee, q = d$q5_corrige, s = "Estimation indirecte")[d$age != "15-19", ], data.frame(sexe = u$sexe, t = u$annee, q = u$q5, s = "UNICEF"))
 figure(ggplot(g, aes(t, q, colour = s)) + geom_line(linewidth = 1) + geom_point(size = 2) + facet_wrap(~sexe) + scale_colour_manual(values = c(BLEU, ORANGE), name = NULL) +
   expand_limits(y = 0) + theme(legend.position = "bottom") + labs(title = "Ghana, mortalité avant 5 ans : méthode indirecte et UNICEF", x = NULL, y = "Décès pour 1 000 naissances"), "mortalite_ghana.png")
+an <- c("20-24" = 2020, "25-29" = 2018, "30-34" = 2016, "35-39" = 2014, "40-44" = 2012, "45-49" = 2009)
+o <- d[d$age != "15-19", ]; o$annee <- an[o$age]
+o <- merge(o[c("sexe", "annee", "q1", "q5_corrige")], u, by = c("sexe", "annee"), suffixes = c("", "_unicef"))
+o$ecart_q5 <- o$q5_corrige - o$q5
+write.csv(o, "resultats/comparaison_unicef.csv", row.names = FALSE)
 finir()

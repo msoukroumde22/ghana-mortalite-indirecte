@@ -2,6 +2,8 @@
 
 EDS 2022, méthode de Brass dans sa version Trussell, table-type Princeton Nord. Travail de Master 1 de démographie (ISSP, Université Joseph Ki-Zerbo), avec Mohammed Sanfo.
 
+**[Voir tous les résultats : tableaux, tests et interprétation](RESULTATS.md)**
+
 ![Mortalité avant 5 ans](resultats/mortalite_ghana.png)
 
 **Résultat.** La mortalité avant 5 ans des filles baisse d'environ 64 à 37 pour 1 000 entre 2009 et 2020, en ligne avec l'UNICEF. Chez les garçons, le dernier point remonte à 63, mais il repose sur des mères de 20-24 ans et reste fragile.
