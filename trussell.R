@@ -1,0 +1,10 @@
+# Coefficients Princeton Nord (Trussell), source : Tools for Demographic Estimation, UIESP
+ages <- c("15-19", "20-24", "25-29", "30-34", "35-39", "40-44", "45-49")
+x_enfant <- c(1, 2, 3, 5, 10, 15, 20)
+A <- cbind(c(1.1119, 1.2390, 1.1884, 1.2046, 1.2586, 1.2240, 1.1772), c(-2.9287, -.6865, .0421, .3037, .4236, .4222, .3486), c(.8507, -.2745, -.5156, -.5656, -.5898, -.5456, -.4624))
+B <- cbind(c(1.0921, 1.3207, 1.5996, 2.0779, 2.7705, 4.1520, 6.9650), c(5.4732, 5.3751, 2.6268, -1.7908, -7.3403, -12.2448, -13.9160), c(-1.9672, .2133, 4.3701, 9.4126, 14.9352, 19.2349, 19.9542))
+rapports <- function(P) c(P[1] / P[2], P[2] / P[3])
+multiplicateur <- function(r) drop(A %*% c(1, r))
+duree <- function(r) drop(B %*% c(1, r))
+logit <- function(q) .5 * log(q / (1 - q))
+antilogit <- function(y) 1 / (1 + exp(-2 * y))
